@@ -1,18 +1,16 @@
+import React from 'react'
 import AppBar from '@mui/material/AppBar'
 import Container from '@mui/material/Container'
 import Toolbar from '@mui/material/Toolbar'
 import Typography from '@mui/material/Typography'
+import './Header.css'
 
 function Header() {
   return (
-    <AppBar position="fixed">
+    <AppBar position="fixed" className="app-header">
       <Container maxWidth="xl">
-        <Toolbar disableGutters sx={{ minHeight: { xs: 56, sm: 64 } }}>
-          <Typography
-            variant="h6"
-            component="div"
-            sx={{ flexGrow: 1, fontWeight: 700 }}
-          >
+        <Toolbar disableGutters className="app-toolbar">
+          <Typography variant="h6" component="div" className="app-title">
             Orangecity Softwares
           </Typography>
         </Toolbar>
